@@ -13,13 +13,11 @@ Hi, I'm **nI7_4DB** ([@Liu1243](https://github.com/Liu1243)). I like building st
 
 ## Featured Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[llm-kv-cache](https://github.com/Liu1243/llm-kv-cache)** | LLM KV cache storage system — chained-hash prefix matching, COW block sharing, hot/warm tiering, FP8/INT4 quantization, cache-aware routing | `Go` |
-| **[raft-kv-db](https://github.com/Liu1243/raft-kv-db)** | Distributed KV store on Raft — leader election, log replication, snapshots, linearizable reads/writes and pluggable storage engines | `Go` |
-| **[KV_DB](https://github.com/Liu1243/KV_DB)** | Persistent KV database built on Bitcask — append-only log files with an in-memory index | `Go` |
-| **[resume-editor](https://github.com/Liu1243/resume-editor)** | Zero-dependency Markdown resume editor — live A4 preview, in-place editing and one-click PDF export | `HTML` `JS` |
-| **[FSF_X](https://github.com/Liu1243/FSF_X)** | Exploration of fully sparse 3D object detection based on FSF (TPAMI 2024) | `Python` |
+- **[llm-kv-cache](https://github.com/Liu1243/llm-kv-cache)** `Go` — LLM KV cache storage system with chained-hash prefix matching, COW block sharing, hot/warm tiering, FP8/INT4 quantization and cache-aware routing.
+- **[raft-kv-db](https://github.com/Liu1243/raft-kv-db)** `Go` — Distributed KV store on Raft: leader election, log replication, snapshots, linearizable reads/writes and pluggable storage engines.
+- **[KV_DB](https://github.com/Liu1243/KV_DB)** `Go` — Persistent KV database built on Bitcask: append-only log files with an in-memory index.
+- **[resume-editor](https://github.com/Liu1243/resume-editor)** `HTML` `JS` — Zero-dependency Markdown resume editor with live A4 preview, in-place editing and one-click PDF export.
+- **[FSF_X](https://github.com/Liu1243/FSF_X)** `Python` — Exploration of fully sparse 3D object detection based on FSF (TPAMI 2024).
 
 ## Toolbox
 
