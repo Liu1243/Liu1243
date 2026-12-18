@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="nI7_4DB — Building storage systems and LLM infrastructure in Go">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#101726"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="0.15" cy="0.05" r="0.75">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="0.92" cy="0.95" r="0.65">
+      <stop offset="0" stop-color="#a371f7" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a5d6ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#8b949e" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow-blue)"/>
+  <rect width="1200" height="300" fill="url(#glow-violet)"/>
+  <rect width="1200" height="1" fill="#ffffff" fill-opacity="0.06"/>
+
+  <!-- intro -->
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+    <text x="72" y="78" font-size="18" font-weight="700" fill="#7ee787">$ whoami</text>
+    <text x="172" y="78" font-size="18" fill="#8b949e">nI7_4DB · Liu1243</text>
+  </g>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="68" y="168" font-size="90" font-weight="800" letter-spacing="-1.5" fill="url(#title)">nI7_4DB</text>
+  </g>
+  <rect x="72" y="190" width="104" height="4" rx="2" fill="url(#accent)"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="72" y="236" font-size="25" font-weight="500" fill="#c9d1d9">Building storage systems &amp; LLM infrastructure in Go.</text>
+  </g>
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+    <text x="72" y="270" font-size="16" fill="#8b949e">Xidian University  ·  Xi'an, China</text>
+  </g>
+
+  <!-- tiered cache motif -->
+  <ellipse cx="993" cy="168" rx="180" ry="100" fill="#1f6feb" fill-opacity="0.16" filter="url(#blur)"/>
+
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+    <text x="858" y="62" font-size="12" letter-spacing="2.4" fill="#6e7681">TIERED KV CACHE</text>
+
+    <!-- connectors -->
+    <line x1="993" y1="132" x2="993" y2="143" stroke="#30363d" stroke-width="2"/>
+    <line x1="993" y1="196" x2="993" y2="207" stroke="#30363d" stroke-width="2"/>
+
+    <!-- hot tier -->
+    <rect x="858" y="80" width="270" height="50" rx="12" fill="#58a6ff" fill-opacity="0.10" stroke="#58a6ff" stroke-opacity="0.50"/>
+    <circle cx="882" cy="105" r="5" fill="#58a6ff"/>
+    <text x="900" y="110" font-size="14" font-weight="700" fill="#e6edf3">HOT</text>
+    <text x="1110" y="110" font-size="13" fill="#8b949e" text-anchor="end">memory</text>
+
+    <!-- warm tier -->
+    <rect x="858" y="144" width="270" height="50" rx="12" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.55"/>
+    <circle cx="882" cy="169" r="5" fill="#a371f7"/>
+    <text x="900" y="174" font-size="14" font-weight="700" fill="#e6edf3">WARM</text>
+    <text x="1110" y="174" font-size="13" fill="#8b949e" text-anchor="end">LSM · Bitcask</text>
+
+    <!-- cold tier -->
+    <rect x="858" y="208" width="270" height="50" rx="12" fill="#7ee787" fill-opacity="0.09" stroke="#7ee787" stroke-opacity="0.45"/>
+    <circle cx="882" cy="233" r="5" fill="#7ee787"/>
+    <text x="900" y="238" font-size="14" font-weight="700" fill="#e6edf3">COLD</text>
+    <text x="1110" y="238" font-size="13" fill="#8b949e" text-anchor="end">FP8 · INT4</text>
+  </g>
+</svg>
